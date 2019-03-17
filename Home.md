@@ -5,6 +5,8 @@ Original: https://figch.de/index.php?nav=bobbycar
 
 Fork: https://larsm.org/allrad-e-bobby-car/
 
+Communicate over SWD: https://www.silabs.com/documents/public/application-notes/an0062.pdf
+
 Hoverboard Mainboard Hack mit Präsentation: https://github.com/NiklasFauth/hoverboard-firmware-hack
 
 
